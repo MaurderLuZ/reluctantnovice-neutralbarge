@@ -1,0 +1,9 @@
+{
+  "framework": "blank",
+  "start_command": "",
+  "docker_image": "striqr-gui:bookworm",
+  "striqr_project_load": "Blank",
+  "auto_start": "false",
+  "warningmessage": false,
+  "message": ""
+}
